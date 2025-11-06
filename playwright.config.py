@@ -1,0 +1,1 @@
+# Using default Playwright config; headed mode enabled in tests.
